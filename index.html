@@ -121,6 +121,7 @@ const equipment=[
 {qty:2,name:'محطة خلط مركزية',brand:'O.CUOGHI',spec:'محطة خلط مركزية',notes:'محطة خلط مركزية كووجي',image:'equipment-01.jpg'},
 {qty:1,name:'محطة خلط مركزية',brand:'LIEBHERR',spec:'محطة خلط مركزية',notes:'محطة خلط مركزية ليبهير',image:'equipment-02.jpg'},
 {qty:1,name:'محطة خلط مركزية',brand:'KIFAH',spec:'محطة خلط مركزية',notes:'محطة خلط مركزية الكفاح',image:'equipment-03.jpg'},
+ {qty:3,name:'محطة إنتاج الثلج الرقائقي',brand:'',spec:'',notes:'لتبريد الخرسانة',image:'equipment-12.jpg'},
 {qty:2,name:'مضخة خرسانة',brand:'SCHWING',spec:'36 متر',notes:'مضخة خرسانة بطول 36 متر',image:'equipment-07.jpg'},
 {qty:2,name:'مضخة خرسانة',brand:'SCHWING',spec:'42 متر',notes:'مضخة خرسانة بطول 42 متر',image:'equipment-08.jpg'},
 {qty:1,name:'مضخة خرسانة',brand:'SCHWING',spec:'47 متر',notes:'مضخة خرسانة بطول 47 متر',image:'equipment-04.jpg'},
@@ -128,8 +129,7 @@ const equipment=[
 {qty:1,name:'مضخة خرسانة',brand:'JUNJIN',spec:'37 متر',notes:'مضخة خرسانة بطول 37 متر',image:'equipment-05.jpg'},
 {qty:1,name:'مضخة خرسانة',brand:'ZOOMLION',spec:'66 متر',notes:'مضخة خرسانة بطول 66 متر',image:'equipment-06.jpg'},
 {qty:45,name:'شاحنة خلط ونقل الخرسانة',brand:'',spec:'12 م³',notes:'شاحنات خلط ونقل الخرسانة',image:'equipment-10.jpg'},
-{qty:4,name:'شيول',brand:'Caterpillar',spec:'',notes:'شيولات كاتربيلر',image:'equipment-11.jpg'},
-{qty:3,name:'محطة إنتاج الثلج الرقائقي',brand:'',spec:'',notes:'لتبريد الخرسانة',image:'equipment-12.jpg'}
+{qty:4,name:'شيول',brand:'Caterpillar',spec:'',notes:'شيولات كاتربيلر',image:'equipment-11.jpg'}
 ];
 const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function renderEquipment(){
